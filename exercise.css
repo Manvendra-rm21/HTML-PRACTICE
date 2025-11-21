@@ -1,0 +1,119 @@
+*{
+    padding: auto;
+    box-sizing: border-box;
+}
+
+nav{
+    
+    width: 80%;
+    
+}
+.l1{
+    background-color: lightgrey;
+    height: 60px;
+    width: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+ul{
+    /* background-color: lightgrey; */
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    align-items: center;
+    height: 80px;
+    /* width: 100%; */
+    /* border: 1px solid black; */
+}
+.nav-parent{
+    display: flex;
+    justify-content: center;
+}
+
+.header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hero-image{
+    background-color: lightgrey;
+    height: 450px;
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+}
+
+.sub{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 20px;
+    width: 80%;
+}
+.section{
+    display: flex;
+    justify-content: center;
+}
+.sub div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: lightgrey;
+    height: 350px;
+    width: 350px;
+    border: 1px solid black;
+}
+.sec2{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 0px 150px 0px 150px;
+
+}
+
+
+.section2{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    width: 100%;
+    
+}
+
+.card1{
+    background-color: lightgrey;
+    height: 250px;
+    width: 50%;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.card2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+}
+
+
+
+.footer{
+    background-color: lightgrey;
+    height: 100px;
+    width: 80%;
+    border: 1px solid black;
+}
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+

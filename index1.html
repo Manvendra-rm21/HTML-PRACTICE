@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  height: 1500px; /* for scroll demo */
+  padding: 20px;
+}
+
+.static {
+  position: static;
+  background: lightgray;
+  padding: 10px;
+}
+
+.relative {
+  position: relative;
+  top: 20px;
+  left: 30px;
+  background: lightgreen;
+  padding: 10px;
+}
+
+.absolute-container {
+  position: relative;
+  height: 150px;
+  background: lightblue;
+  margin-top: 20px;
+}
+
+.absolute {
+  position: absolute;
+  top: 30px;
+  right: 20px;
+  background: tomato;
+  padding: 10px;
+}
+
+.fixed {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: gold;
+  padding: 10px;
+}
+
+.sticky {
+  position: sticky;
+  top: 0;
+  background: pink;
+  padding: 10px;
+}
+</style>
+</head>
+<body>
+
+<div class="static">Static: normal flow</div>
+<div class="relative">Relative: slightly moved</div>
+
+<div class="absolute-container">
+  Absolute container
+  <div class="absolute">Absolute: moves freely inside parent</div>
+</div>
+
+<div class="sticky">Sticky: sticks when you scroll!</div>
+
+<div class="fixed">Fixed: always visible</div>
+
+</body>
+</html>
